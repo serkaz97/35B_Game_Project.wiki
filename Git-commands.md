@@ -9,3 +9,9 @@
 ### Pobranie master'a na swój branch
 `git fetch origin`<br>
 `git merge origin/master`
+### Wysłanie zmian na swój branch
+`git add *`<br>
+`git commit -m "opis zmian"`<br>
+`git push`
+### Wysłanie zmian na mastera
+`pull request przez przeglądarkę`
